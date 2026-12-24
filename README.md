@@ -1,10 +1,10 @@
-# 🌀 Collatz-Lyapunov: Discovering the Hidden Gradient in Chaos
+#  Collatz-Lyapunov: Discovering the Hidden Gradient in Chaos
 
 > **"Can one of the most famously 'unsolvable' problems in mathematics be used to build a better machine learning optimizer?"**
 
 This project bridges the gap between **Discrete Dynamical Systems** and **Continuous Optimization**. By training a Neural Network to find a **Neural Lyapunov Surface** for the Collatz Conjecture, I've demonstrated that even "chaotic" discrete rules can be modeled as a directed descent on a learned energy manifold.
 
-## 📋 Table of Contents
+##  Table of Contents
 - [Overview](#overview)
 - [The Vision: Why Collatz?](#-the-vision-why-collatz)
 - [The Research Journey](#-the-research-journey)
